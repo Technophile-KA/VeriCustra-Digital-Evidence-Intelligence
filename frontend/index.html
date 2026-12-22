@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="VeriCustra Digital Evidence Intelligence">
+  <title>VeriCustra | Digital Evidence Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <section id="login" class="login-screen">
+    <div class="login-glow"></div>
+    <div class="login-brand">
+      <img src="assets/vericustra-logo.png" alt="VeriCustra logo">
+      <div><strong>VERICUSTRA</strong><span>DIGITAL EVIDENCE INTELLIGENCE</span></div>
+    </div>
+    <div class="card login-box">
+      <div class="eyebrow">SECURE INVESTIGATION WORKSPACE</div>
+      <h1>Welcome back<span>.</span></h1>
+      <p class="muted">Sign in to access your evidence workspace.</p>
+      <label for="lu">Username</label><input id="lu" autocomplete="username" placeholder="Enter your username">
+      <label for="lp">Password</label><input id="lp" type="password" autocomplete="current-password" placeholder="Enter your password">
+      <button class="primary full" onclick="auth('login')">Sign in <span>→</span></button>
+      <button class="secondary full register-btn" onclick="auth('register')">Create an account</button>
+      <div id="lmsg" class="msg err" role="status"></div>
+      <div class="login-foot"><span class="status-dot"></span> Protected evidence environment</div>
+    </div>
+    <div class="login-bottom">PRESERVE <i>·</i> VERIFY <i>·</i> TRACE</div>
+  </section>
+
+  <div id="app" class="app-shell hidden">
+    <aside id="nav" class="sidebar">
+      <div class="brand-row">
+        <img src="assets/vericustra-logo.png" alt="VeriCustra">
+        <div class="brand-copy"><strong>VERICUSTRA</strong><small>Evidence Intelligence</small></div>
+        <button class="collapse-btn" aria-label="Collapse navigation" onclick="document.getElementById('nav').classList.toggle('collapsed')">‹</button>
+      </div>
+      <div class="nav-caption lbl">WORKSPACE</div>
+      <div class="nav-links"></div>
+      <div class="sidebar-bottom">
+        <div class="secure-card"><span class="status-dot"></span><div class="lbl"><b>Workspace secured</b><small>Evidence integrity tools ready</small></div></div>
+        <div class="brand-tag lbl">PRESERVE. VERIFY. TRACE.</div>
+      </div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar">
+        <div class="topbar-title"><div class="eyebrow">DIGITAL FORENSICS WORKSPACE</div><h2 id="title">Dashboard</h2></div>
+        <div class="top-actions"><span class="system-state"><span class="status-dot"></span> System online</span><div class="user-pill"><span class="user-avatar">VC</span><span id="who">Investigator</span></div><button class="secondary logout-btn" onclick="logout()">Sign out</button><button class="mobile-menu" onclick="document.getElementById('nav').classList.toggle('mobile-open')" aria-label="Toggle menu">☰</button></div>
+      </header>
+      <section id="view" class="content-area" aria-live="polite"></section>
+      <footer class="app-footer"><span>VERICUSTRA <i>·</i> DIGITAL EVIDENCE INTELLIGENCE</span><span>Preserve. Verify. Trace.</span></footer>
+    </main>
+  </div>
+  <script src="js/app.js"></script>
+</body></html>
